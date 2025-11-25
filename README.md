@@ -228,3 +228,4 @@ Make sure to set up your environment variables properly:
 
 This project is open source and available under the MIT License.
 # TravelDiary
+# TravelDiary

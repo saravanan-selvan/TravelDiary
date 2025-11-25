@@ -1,0 +1,74 @@
+Hello
+
+export REGION=us-east1
+
+curl -LO raw.githubusercontent.com/QUICK-GCP-LAB/2-Minutes-Labs-Solutions/main/User%20Authentication%20Identity-Aware%20Proxy/gsp499.sh
+
+sudo chmod +x gsp499.sh
+
+./gsp499.sh
+
+
+export ZONE=us-west1-a
+
+curl -LO raw.githubusercontent.com/QUICK-GCP-LAB/2-Minutes-Labs-Solutions/main/Cloud%20Monitoring%20Qwik%20Start/gsp089.sh
+
+sudo chmod +x gsp089.sh
+
+./gsp089.sh
+
+
+curl -LO raw.githubusercontent.com/Techcps/Google-Cloud-Skills-Boost/master/VPC%20Networks%20Controlling%20Access/arcadecrew.sh
+sudo chmod +x arcadecrew.sh
+./arcadecrew.sh
+
+curl -LO https://raw.githubusercontent.com/Itsabhishek7py/GoogleCloudSkillsboost/refs/heads/main/VPC%20Networks%20-%20Controlling 20Access/abhishek.sh
+
+sudo chmod +x abhishek.sh
+
+/abhishek.sh
+
+export ZONE=us-east4-c
+
+
+export API_KEY=AIzaSyDO2ZUAMGuftpwAdAb4CEiZLdbpxqJrNHo
+
+
+curl -LO raw.githubusercontent.com/QUICK-GCP-LAB/2-Minutes-Labs-Solutions/main/Google%20Cloud%20Speech-to-Text%20API%20Qwik%20Start/gsp119.sh
+
+sudo chmod +x gsp119.sh
+
+./gsp119.sh
+
+export ZONE=us-central1-a
+
+
+curl -LO raw.githubusercontent.com/QUICK-GCP-LAB/2-Minutes-Labs-Solutions/main/Cloud%20SQL%20for%20MySQL%20Qwik%20Start/gsp151.sh
+
+sudo chmod +x gsp151.sh
+
+./gsp151.sh
+
+
+export REGION=us-central
+
+
+curl -LO raw.githubusercontent.com/QUICK-GCP-LAB/2-Minutes-Labs-Solutions/main/User%20Authentication%20Identity-Aware%20Proxy/gsp499.sh
+
+sudo chmod +x gsp499.sh
+
+./gsp499.sh
+
+
+export USER_2=student-01-d350684f94a5@qwiklabs.net
+export ZONE=us-west1-c
+export TOPIC=topic-memories-235
+export FUNCTION=memories-thumbnail-creator
+
+
+
+curl -LO raw.githubusercontent.com/QUICK-GCP-LAB/2-Minutes-Labs-Solutions/main/Set%20Up%20an%20App%20Dev%20Environment%20on%20Google%20Cloud%20Challenge%20Lab/gsp315.sh
+
+sudo chmod +x gsp315.sh
+
+./gsp315.sh
